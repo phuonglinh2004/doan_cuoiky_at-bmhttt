@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "source": "NIST ACVP-Server",
+  "source_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+  "downloaded_at_utc": null,
+  "prepared_at_utc": "2026-12-26T08:52:39.761131+00:00",
+  "algorithm": "AES-GCM",
+  "files_read": 2,
+  "vector_records_read": 60,
+  "unique_key_iv_pairs": 60,
+  "duplicate_records_removed": 0,
+  "distinct_keys": 60,
+  "direction_counts": {
+    "encrypt": 30,
+    "decrypt": 30
+  },
+  "nonce_hex_length_distribution": {
+    "24": 30,
+    "30": 30
+  },
+  "key_hex_length_distribution": {
+    "32": 60
+  },
+  "test_group_ids": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

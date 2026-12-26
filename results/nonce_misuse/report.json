@@ -1,0 +1,92 @@
+{
+  "scope": "Controlled AES-GCM nonce-reuse monitoring and blocking",
+  "seeds": [
+    42,
+    1337,
+    2026
+  ],
+  "operations_per_seed": 810,
+  "key_count": 3,
+  "clean_nonce_events_per_seed": 750,
+  "reuse_events_per_seed": 30,
+  "same_nonce_different_key_events_per_seed": 30,
+  "detectors": [
+    {
+      "detector": "B0_nonce_only",
+      "seeds": [
+        42,
+        1337,
+        2026
+      ],
+      "mean": {
+        "accuracy": 0.9629629629629629,
+        "precision": 0.5,
+        "recall": 1.0,
+        "false_alarm": 0.038461538461538464,
+        "events_per_s": 151186.62895257972
+      },
+      "population_stdev": {
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm": 0.0,
+        "events_per_s": 27373.90900527528
+      },
+      "mean_blocked_reuse": 30,
+      "mean_blocked_clean": 30,
+      "mean_cipher_calls": 750
+    },
+    {
+      "detector": "B1_exact_pair",
+      "seeds": [
+        42,
+        1337,
+        2026
+      ],
+      "mean": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_alarm": 0.0,
+        "events_per_s": 128879.67564890071
+      },
+      "population_stdev": {
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm": 0.0,
+        "events_per_s": 5527.361666483044
+      },
+      "mean_blocked_reuse": 30,
+      "mean_blocked_clean": 0,
+      "mean_cipher_calls": 780
+    },
+    {
+      "detector": "V1_norm_pair",
+      "seeds": [
+        42,
+        1337,
+        2026
+      ],
+      "mean": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_alarm": 0.0,
+        "events_per_s": 126999.53786128442
+      },
+      "population_stdev": {
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "false_alarm": 0.0,
+        "events_per_s": 15182.670022180753
+      },
+      "mean_blocked_reuse": 30,
+      "mean_blocked_clean": 0,
+      "mean_cipher_calls": 780
+    }
+  ],
+  "raw_events_csv": "results\\nonce_misuse\\raw_events.csv",
+  "per_seed_summary_csv": "results\\nonce_misuse\\summary.csv"
+}

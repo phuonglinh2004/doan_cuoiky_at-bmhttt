@@ -1,0 +1,7 @@
+{
+  "source": "NIST ACVP-Server",
+  "source_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+  "downloaded_at_utc": null,
+  "note": "Ngày tải không được ghi lại; phiên bản được cố định bằng mã commit",
+  "source_url": "https://github.com/usnistgov/ACVP-Server"
+}

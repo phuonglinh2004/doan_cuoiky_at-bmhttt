@@ -1,0 +1,46 @@
+{
+  "algorithm": "AES-GCM",
+  "vectors_total": 60,
+  "vectors_passed": 60,
+  "vectors_failed": 0,
+  "groups": [
+    {
+      "tg_id": 1,
+      "direction": "encrypt",
+      "tag_len_bits": 128,
+      "vectors": 15,
+      "passed": 15,
+      "failed": 0,
+      "invalid_tag_rejections": 0
+    },
+    {
+      "tg_id": 2,
+      "direction": "encrypt",
+      "tag_len_bits": 32,
+      "vectors": 15,
+      "passed": 15,
+      "failed": 0,
+      "invalid_tag_rejections": 0
+    },
+    {
+      "tg_id": 3,
+      "direction": "decrypt",
+      "tag_len_bits": 128,
+      "vectors": 15,
+      "passed": 15,
+      "failed": 0,
+      "invalid_tag_rejections": 3
+    },
+    {
+      "tg_id": 4,
+      "direction": "decrypt",
+      "tag_len_bits": 32,
+      "vectors": 15,
+      "passed": 15,
+      "failed": 0,
+      "invalid_tag_rejections": 7
+    }
+  ],
+  "failures": [],
+  "validated_at_utc": "2026-12-26T10:01:14.020333+00:00"
+}

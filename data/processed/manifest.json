@@ -1,0 +1,12 @@
+[
+  {
+    "path": "ACVP-AES-GCM-1.0\\prompt.json",
+    "sha256": "2ab9f4076e6c4c444b866a9d8f37d72250a0f42f2b07773a9f9c55971e312216",
+    "bytes": 15700
+  },
+  {
+    "path": "ACVP-AES-GCM-1.0\\expectedResults.json",
+    "sha256": "1a958346f9415a023b6aff92c91239afd2512a3a6fd113b76d55785131fa8456",
+    "bytes": 6364
+  }
+]

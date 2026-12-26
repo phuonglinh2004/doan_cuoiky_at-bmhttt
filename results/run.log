@@ -1,0 +1,20 @@
+2026-12-26 02:23:47,844 Started experiments: seeds=[42, 1337, 2026] reuse_rates=[0.001, 0.01, 0.05] input_pairs=60 expand_per_key=1000 test_frac=0.5
+2026-12-26 02:23:48,748 Selected window size on train: seed=42 rate=0.001 chosen_W=10000
+2026-12-26 02:23:53,604 Completed (seed=42, reuse_rate=0.001): test_events=30030 positives=19
+2026-12-26 02:23:54,302 Selected window size on train: seed=42 rate=0.01 chosen_W=10000
+2026-12-26 02:23:59,192 Completed (seed=42, reuse_rate=0.01): test_events=30300 positives=223
+2026-12-26 02:23:59,953 Selected window size on train: seed=42 rate=0.05 chosen_W=10000
+2026-12-26 02:24:05,456 Completed (seed=42, reuse_rate=0.05): test_events=31500 positives=1128
+2026-12-26 02:24:06,370 Selected window size on train: seed=1337 rate=0.001 chosen_W=10000
+2026-12-26 02:24:11,112 Completed (seed=1337, reuse_rate=0.001): test_events=30030 positives=19
+2026-12-26 02:24:11,796 Selected window size on train: seed=1337 rate=0.01 chosen_W=10000
+2026-12-26 02:24:16,887 Completed (seed=1337, reuse_rate=0.01): test_events=30300 positives=219
+2026-12-26 02:24:17,609 Selected window size on train: seed=1337 rate=0.05 chosen_W=10000
+2026-12-26 02:24:23,031 Completed (seed=1337, reuse_rate=0.05): test_events=31500 positives=1109
+2026-12-26 02:24:23,935 Selected window size on train: seed=2026 rate=0.001 chosen_W=10000
+2026-12-26 02:24:28,685 Completed (seed=2026, reuse_rate=0.001): test_events=30030 positives=17
+2026-12-26 02:24:29,378 Selected window size on train: seed=2026 rate=0.01 chosen_W=10000
+2026-12-26 02:24:34,790 Completed (seed=2026, reuse_rate=0.01): test_events=30300 positives=198
+2026-12-26 02:24:35,522 Selected window size on train: seed=2026 rate=0.05 chosen_W=10000
+2026-12-26 02:24:41,095 Completed (seed=2026, reuse_rate=0.05): test_events=31500 positives=1098
+2026-12-26 02:24:41,107 Saved results/raw/results.csv (90 rows), results/raw/errors_by_scenario.csv (94 rows), and results/summary.csv (30 rows)

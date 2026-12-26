@@ -1,0 +1,4 @@
+cryptography==50.0.2
+pycryptodome==4.7.0
+matplotlib==3.11.2
+pytest==9.1.1

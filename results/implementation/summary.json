@@ -1,0 +1,120 @@
+{
+  "scope": "AES-GCM implementation conformance and negative testing",
+  "library": "Python cryptography",
+  "source": "NIST ACVP AES-GCM vectors",
+  "repetitions": 3,
+  "timing_iterations_per_repetition": 100,
+  "started_at_utc": "2026-12-25T19:23:43.267568+00:00",
+  "runs": [
+    {
+      "repetition": 1,
+      "official_vectors": 60,
+      "official_passed": 60,
+      "mutation_tests": 88,
+      "mutations_rejected": 88,
+      "tests_total": 148,
+      "tests_passed": 148,
+      "tests_failed": 0,
+      "pass_rate": 1.0,
+      "timing_iterations": 100,
+      "timed_test_evaluations": 14800,
+      "elapsed_seconds": 0.2003335999997944,
+      "tests_per_second": 73876.77354180822,
+      "failures": []
+    },
+    {
+      "repetition": 2,
+      "official_vectors": 60,
+      "official_passed": 60,
+      "mutation_tests": 88,
+      "mutations_rejected": 88,
+      "tests_total": 148,
+      "tests_passed": 148,
+      "tests_failed": 0,
+      "pass_rate": 1.0,
+      "timing_iterations": 100,
+      "timed_test_evaluations": 14800,
+      "elapsed_seconds": 0.20243260000097507,
+      "tests_per_second": 73110.75389995836,
+      "failures": []
+    },
+    {
+      "repetition": 3,
+      "official_vectors": 60,
+      "official_passed": 60,
+      "mutation_tests": 88,
+      "mutations_rejected": 88,
+      "tests_total": 148,
+      "tests_passed": 148,
+      "tests_failed": 0,
+      "pass_rate": 1.0,
+      "timing_iterations": 100,
+      "timed_test_evaluations": 14800,
+      "elapsed_seconds": 0.20250270000178716,
+      "tests_per_second": 73085.44527983767,
+      "failures": []
+    }
+  ],
+  "categories": {
+    "acvp_encrypt": {
+      "runs_total": 90,
+      "runs_passed": 90,
+      "pass_rate": 1.0
+    },
+    "acvp_invalid_tag_rejection": {
+      "runs_total": 30,
+      "runs_passed": 30,
+      "pass_rate": 1.0
+    },
+    "acvp_valid_decrypt": {
+      "runs_total": 60,
+      "runs_passed": 60,
+      "pass_rate": 1.0
+    },
+    "reject_tampered_aad": {
+      "runs_total": 60,
+      "runs_passed": 60,
+      "pass_rate": 1.0
+    },
+    "reject_tampered_ciphertext": {
+      "runs_total": 24,
+      "runs_passed": 24,
+      "pass_rate": 1.0
+    },
+    "reject_tampered_iv": {
+      "runs_total": 60,
+      "runs_passed": 60,
+      "pass_rate": 1.0
+    },
+    "reject_tampered_key": {
+      "runs_total": 60,
+      "runs_passed": 60,
+      "pass_rate": 1.0
+    },
+    "reject_tampered_tag": {
+      "runs_total": 60,
+      "runs_passed": 60,
+      "pass_rate": 1.0
+    }
+  },
+  "summary": {
+    "official_vectors_per_run": 60,
+    "official_pass_rate_mean": 1.0,
+    "mutation_cases_per_run": 88,
+    "mutation_rejection_rate_mean": 1.0,
+    "extended_pass_rate_mean": 1.0,
+    "tests_per_second_mean": 73357.65757386808,
+    "tests_per_second_stdev": 367.2158063872144,
+    "elapsed_seconds_mean": 0.2017563000008522,
+    "elapsed_seconds_stdev": 0.0010064077941821608
+  },
+  "environment": {
+    "python": "3.13.1",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "cpu_count": 8,
+    "cryptography": "50.0.2",
+    "openssl": "OpenSSL 4.0.3 29 Sep 2026"
+  }
+}
